@@ -2,6 +2,9 @@ import { zoo } from './zoo.js';
 
 describe('zoo', () => {
   it('should work', () => {
-    expect(zoo()).toEqual('zoo');
+    const result = zoo();
+    expect(result).toMatch(
+      /^\[ZOO\] (cow says moo|dog says woof|pig says oink)!$/
+    );
   });
 });
